@@ -7,3 +7,24 @@ Bytebytego_Big_Archive_System_Design_2025.pdf
 # Editor
 .vscode/
 *.swp
+
+# Secrets — never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.secret
+credentials.json
+secrets.json
+service-account.json
+auth.json
+*.token
+id_rsa
+id_ed25519
+*.ppk
+.aws/
+kubeconfig
+*.kubeconfig
