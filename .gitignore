@@ -1,0 +1,9 @@
+# Large PDF — exceeds GitHub's 100MB file limit
+Bytebytego_Big_Archive_System_Design_2025.pdf
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
